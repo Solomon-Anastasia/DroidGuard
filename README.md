@@ -66,11 +66,11 @@ Real-time communication between the client and server is optimized via WebSocket
 The design is minimalist, focusing on clarity. The user can search for applications, cancel active scans, and filter the history.
 
 <p align="center">
-  <img src="Documentatie/img/app/MainMenu1.jpg" width="250" alt="Main Menu"/>
+  <img src="Documentatie/img/App/MainMenu1.jpg" width="250" alt="Main Menu"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="Documentatie/img/app/SelectApp1.jpg" width="250" alt="App Selection"/>
+  <img src="Documentatie/img/App/SelectApp1.jpg" width="250" alt="App Selection"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="Documentatie/img/app/Result12.jpg" width="250" alt="Security Report"/>
+  <img src="Documentatie/img/App/Result12.jpg" width="250" alt="Security Report"/>
 </p>
 
 ---
