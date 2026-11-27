@@ -81,9 +81,9 @@ The system was tested on commercial applications as well as manually built malic
 
 | App Version | Inserted Indicators | Verdict | Score | Image |
 | :--- | :--- | :---: | :---: | :---: |
-| **V1 (Low Severity)** | Suspicious declared permissions (Boot, SMS), but unused. | `CLEAN` | **0.15** | <img src="Documentatie/img/app/MalitiousApp11.png" width="100"> |
-| **V2 (Medium Severity)** | Hardcoded SMS calls (`SmsManager`) + Base64 obfuscation. | `CLEAN` | **0.30** | <img src="Documentatie/img/app/MalitiousApp21.png" width="100"> |
-| **V3 (Critical Severity)**| Root execution (`su`), `DexClassLoader` (dropper), C2 addresses. | `SUSPICIOUS` | **1.0** | <img src="Documentatie/img/app/MalitiousApp31.png" width="100"> |
+| **V1 (Low Severity)** | Suspicious declared permissions (Boot, SMS), but unused. | `CLEAN` | **0.15** | <img src="Documentatie/img/App/MalitiousApp11.png" width="100"> |
+| **V2 (Medium Severity)** | Hardcoded SMS calls (`SmsManager`) + Base64 obfuscation. | `CLEAN` | **0.30** | <img src="Documentatie/img/App/MalitiousApp21.png" width="100"> |
+| **V3 (Critical Severity)**| Root execution (`su`), `DexClassLoader` (dropper), C2 addresses. | `SUSPICIOUS` | **1.0** | <img src="Documentatie/img/App/MalitiousApp31.png" width="100"> |
 
 ---
 
